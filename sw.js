@@ -1,5 +1,5 @@
 // Keeps the page working without a connection. The network always wins when it answers.
-const CACHE = "bloom-excel-api-integration-4";
+const CACHE = "bloom-excel-api-integration-5";
 const FILES = [
   "./",
   "./app.webmanifest",
