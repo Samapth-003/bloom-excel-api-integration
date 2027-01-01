@@ -1,0 +1,12 @@
+{
+  "name": "bloom-excel-api-integration",
+  "version": "2.0.0",
+  "description": "Excel, CSV and JSON in and out for Indian market data, plus a live link for Excel",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": { ".": "./src/index.js", "./xlsx": "./src/xlsx.js", "./api": "./src/api.js" },
+  "bin": { "bloom-excel": "cli.js" },
+  "scripts": { "test": "node --test \"test/*.test.js\"", "start": "node server.js" },
+  "engines": { "node": ">=22.13" },
+  "repository": { "type": "git", "url": "git+https://github.com/Samapth-003/bloom-excel-api-integration.git" }
+}

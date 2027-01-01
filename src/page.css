@@ -1,0 +1,15 @@
+.columns-list { display: grid; }
+.column { display: grid; grid-template-columns: auto minmax(0, 1fr) minmax(0, 1fr) auto; gap: 8px 12px; align-items: center; padding: 8px 0; border-bottom: 1px solid var(--line); }
+.column:last-child { border-bottom: 0; }
+.column .check { min-width: 0; }
+.column .moves { display: flex; }
+.column .tap { display: grid; place-items: center; width: 44px; height: 44px; }
+.preview td, .preview tbody th { max-width: 320px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.tabs { display: flex; gap: 8px; overflow-x: auto; padding: 4px; margin: -4px; }
+.tabs button { flex: none; }
+input[type="file"] { padding: 8px; }
+@media (max-width: 560px) {
+  .column { grid-template-columns: 44px minmax(0, 1fr) auto; }
+  .column .kind { grid-column: 2 / -1; grid-row: 2; }
+  .column .moves { grid-column: 3; grid-row: 1; }
+}
