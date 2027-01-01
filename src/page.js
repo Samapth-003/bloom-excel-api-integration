@@ -207,8 +207,11 @@ function savePanel() {
     h("p", { class: "muted small" }, "CSV and JSON save the sheet you are looking at.")));
 }
 
-main.append(source, message, work);
-connectFrame(({ input }) => {
+const missingBox = h("div", { "aria-live": "polite" });
+main.append(source, message, missingBox, work);
+connectFrame(({ input, context }) => {
+  const missing = (context.missing ?? []).map((k) => NAMES[k]?.toLowerCase()).filter(Boolean);
+  clear(missingBox, missing.length ? notice(`Not connected in the dashboard, so not listed: ${missing.join(", ")}.`, "warn") : null);
   const sheets = DATASETS.filter((d) => input[d]?.length).map((d) => ({ name: NAMES[d], records: input[d] }));
   if (input.records?.length) sheets.unshift({ name: "Data", records: input.records });
   // A refresh from the dashboard must not undo column choices or replace an opened file.

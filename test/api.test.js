@@ -1,6 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
+import { fileURLToPath } from "node:url";
 import { fetchAll } from "../src/api.js";
 import { fromJSON, open, save } from "../src/convert.js";
 import { run } from "../src/index.js";
@@ -66,7 +67,7 @@ test("old files and unknown types get a clear answer", async () => {
 });
 
 test("the Excel link serves all formats to this computer only", async (t) => {
-  const server = link(new URL("../src/sample.json", import.meta.url).pathname);
+  const server = link(fileURLToPath(new URL("../src/sample.json", import.meta.url)));
   const port = await listen(server, 0);
   t.after(() => server.close());
   const base = "http://127.0.0.1:" + port;

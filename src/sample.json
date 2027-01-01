@@ -512,7 +512,7 @@
     },
     {
       "uid": "sample-idx-0",
-      "instrument": "SAMPLE:INDEX",
+      "instrument": "SAMPLE:MARKET",
       "quality": "sample",
       "at": "2026-12-30T10:00:00+05:30",
       "source": {
@@ -524,7 +524,7 @@
     },
     {
       "uid": "sample-idx-1",
-      "instrument": "SAMPLE:INDEX",
+      "instrument": "SAMPLE:MARKET",
       "quality": "sample",
       "at": "2026-12-30T11:00:00+05:30",
       "source": {
@@ -536,7 +536,7 @@
     },
     {
       "uid": "sample-idx-2",
-      "instrument": "SAMPLE:INDEX",
+      "instrument": "SAMPLE:MARKET",
       "quality": "sample",
       "at": "2026-12-30T12:00:00+05:30",
       "source": {
